@@ -2,14 +2,14 @@
 
 - [🏠 Home](Home)
 - [🗒️ Changelog](Changelog)
-- [❓ FAQ](Frequently_Asked_Questions.md)
+- [❓ FAQ](Frequently-Asked-Questions)
 - [✨ Credits](Credits)
 - [Planning](https://github.com/users/Starciad/projects/4/views/1)
 
 ## 🎮 Game Content
 
-- [🧩 Elements Overview](Game_Elements)
-- [📘 Gameplay Manual](Gameplay_Manual)
+- [🧩 Elements Overview](Game-Elements)
+- [📘 Gameplay Manual](Gameplay-Manual)
 
 ## 🌐 Links & Downloads
 
@@ -18,17 +18,17 @@
 
 ## 🤝 Contributions
 
-- [📂 Project Repository](Repository)
-- [🛠️ Contribution Guide](Contribution_Guide)
-- [🌍 Translation Guide](Translation_Guide)
+- [📂 Project Repository](Project-Repository)
+- [🛠️ Contribution Guide](Contribution-Guide)
+- [🌍 Translation Guide](Translation-Guide)
 
 ## 🛠️ Development Guides
 
-- [💻 Development Setup](Development_Setup)
+- [💻 Development Setup](Development-Setup)
 - [🏗️ Compiling the Game](Compiling)
-	- [🔷 Windows](Compiling_for_Windows)
-	- [🐧 Linux](Compiling_for_Linux)
-	- [🍎 MacOS](Compiling_for_MacOS)
+	- [🔷 Windows](Compiling-for-Windows)
+	- [🐧 Linux](Compiling-for-Linux)
+	- [🍎 MacOS](Compiling-for-MacOS)
 
 ## 📖 Additional Resources
 
