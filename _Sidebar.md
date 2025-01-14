@@ -4,7 +4,7 @@
 - [🗒️ Changelog](Changelog)
 - [❓ FAQ](Frequently-Asked-Questions)
 - [✨ Credits](Credits)
-- [Planning](https://github.com/users/Starciad/projects/4/views/1)
+- [🪐 Planning](https://github.com/users/Starciad/projects/4/views/1)
 
 ## 🎮 Game Content
 
@@ -19,13 +19,16 @@
 ## 🤝 Contributions
 
 - [📂 Project Repository](Project-Repository)
-- [🛠️ Contribution Guide](Contribution-Guide)
+- [🛠️ Contribution Guide](Contributing-to-the-Project)
+	- [👨‍💻 Coding](Contributing-to-the-Project-with-Coding)
+	- [📜 Translation](Contributing-to-the-Project-with-Translation)
+	- [💲 Financially](Contributing-to-the-Project-Financially)
 - [🌍 Translation Guide](Translation-Guide)
 
 ## 🛠️ Development Guides
 
 - [💻 Development Setup](Development-Setup)
-- [🏗️ Compiling the Game](Compiling)
+- [🏗️ Compiling the Game](Compiling-the-Game)
 	- [🔷 Windows](Compiling-for-Windows)
 	- [🐧 Linux](Compiling-for-Linux)
 	- [🍎 MacOS](Compiling-for-MacOS)

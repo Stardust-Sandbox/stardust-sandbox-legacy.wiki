@@ -1,5 +1,5 @@
-# Bem-vindo ao Stardust Sandbox Wiki
+# Welcome to the Stardust Sandbox Wiki
 
-Stardust Sandbox é um jogo sandbox inspirado nos jogos clássicos do estilo "Falling-Sand". Oferecendo um ambiente interativo e criativo, explore, construa e teste suas ideias mais incríveis em um mundo que você controla.
+Stardust Sandbox is a sandbox game inspired by classic "Falling-Sand" style games. Offering an interactive and creative environment, explore, build and test your most incredible ideas in a world that you control.
 
-Nesta wiki você poderá obter diversos conteúdos de ajudas, explicações sobre o jogo dentre diversas outras coisas. Os materiais foram escritos e separados cautelosamente para oferecer uma experiência de qualidade a você.
+In this wiki you can find various help content, explanations about the game and many other things. The materials were carefully written and separated to offer you a quality experience.
