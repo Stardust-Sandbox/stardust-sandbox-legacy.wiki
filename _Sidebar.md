@@ -9,7 +9,7 @@
 ## 🎮 Game Content
 
 - [🧩 Elements Overview](GameContent/Elements/Game_Elements)
-- [📘 Gameplay Manual](Gameplay_Manual)
+- [📘 Gameplay Manual](GameContent/Gameplay_Manual)
 
 ## 🌐 Links & Downloads
 
@@ -18,19 +18,17 @@
 
 ## 🤝 Contributions
 
-- [📂 Project Repository](Repository)
-- [🛠️ Contribution Guide](Contribution_Guide)
-- [🌍 Translation Guide](Translation_Guide)
-
----
+- [📂 Project Repository](Contributions/Repository)
+- [🛠️ Contribution Guide](Contributions/Contribution_Guide)
+- [🌍 Translation Guide](Contributions/Translation_Guide)
 
 ## 🛠️ Development Guides
 
-- [💻 Development Setup](Development_Setup)
-- [🏗️ Building Stardust Sandbox](Building_the_Game)
-	- [🔷 Windows](Building_on_Windows)
-	- [🐧 Linux](Building_on_Linux)
-	- [🍎 macOS](Building_on_macOS)
+- [💻 Development Setup](Development/Setup)
+- [🏗️ Building the Game](Development/Building/Introduction)
+	- [🔷 Windows](Development/Building/Windows)
+	- [🐧 Linux](Development/Building/Linux)
+	- [🍎 macOS](Development/Building/MacOS)
 
 ## 📖 Additional Resources
 

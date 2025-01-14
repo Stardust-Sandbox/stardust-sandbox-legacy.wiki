@@ -4,12 +4,13 @@
     "type": "split",
     "children": [
       {
-        "id": "123576c84b7eb1d8",
+        "id": "ea2e924e1419869e",
         "type": "tabs",
         "children": [
           {
-            "id": "6a7e7241ddf056da",
+            "id": "34744ec991f8ea3b",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
@@ -17,6 +18,7 @@
                 "mode": "source",
                 "source": false
               },
+              "pinned": true,
               "icon": "lucide-file",
               "title": "_Sidebar"
             }
@@ -162,8 +164,27 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "38f28444718fee0f",
+  "active": "34744ec991f8ea3b",
   "lastOpenFiles": [
+    "Development/Building/MacOS.md",
+    "_Sidebar.md",
+    "Development/Building/Linux.md",
+    "Development/Building/Windows.md",
+    "Development/Building/Introduction.md",
+    "Development/Setup.md",
+    "Contributions/Translation_Guide.md",
+    "Contributions/Contribution_Guide.md",
+    "Contributions/Repository.md",
+    "GameContent/Elements/Game_Elements.md",
+    "GameContent/Gameplay_Manual.md",
+    "Development/Building",
+    "Development",
+    "Licensing.md",
+    "Contributions",
+    "Gameplay_Manual.md",
+    "FAQ.md",
+    "Credits.md",
+    "Changelog.md",
     "Home.md",
     "GameContent/Elements/Categories/Walls/Walls_(category).md",
     "GameContent/Elements/Categories/Walls/Wall_(element).md",
@@ -174,31 +195,12 @@
     "GameContent/Elements/Categories/Solids/Mounting_Block_(element).md",
     "GameContent/Elements/Categories/Solids/Lamp_(element).md",
     "GameContent/Elements/Categories/Solids/Iron_(element).md",
-    "GameContent/Elements/Categories/Solids/Glass_(element).md",
-    "GameContent/Elements/Categories/Solids/Corruption_(immovable)_(element).md",
-    "GameContent/Elements/Categories/Powders/Stone_(element).md",
-    "GameContent/Elements/Categories/Powders/Snow_(element).md",
-    "GameContent/Elements/Categories/Powders/Sand_(element).md",
-    "GameContent/Elements/Categories/Powders/Powders_(category).md",
-    "GameContent/Elements/Categories/Powders/Mud_(element).md",
-    "GameContent/Elements/Categories/Powders/Ice_(element).md",
-    "GameContent/Elements/Categories/Powders/Grass_(element).md",
-    "GameContent/Elements/Categories/Powders/Dirt_(element).md",
-    "GameContent/Elements/Categories/Powders/Corruption_(movable)_(element).md",
-    "GameContent/Elements/Categories/Liquids/Water_(element).md",
-    "GameContent/Elements/Categories/Liquids/Liquids_(category).md",
-    "GameContent/Elements/Categories/Liquids/Lava_(element).md",
-    "GameContent/Elements/Categories/Liquids/Corruption_(liquid)_(element).md",
-    "GameContent/Elements/Categories/Liquids/Acid_(element).md",
     "GameContent/Elements/Categories/Energies",
     "GameContent/Elements/Categories/Walls",
     "GameContent/Elements/Categories/Solids",
     "GameContent/Elements/Categories/Gases",
     "GameContent/Elements/Categories/Liquids",
     "GameContent/Elements/Categories/Powders",
-    "GameContent/Elements/Categories",
-    "GameContent/Elements",
-    "GameContent",
-    "assets"
+    "GameContent/Elements/Categories"
   ]
 }
