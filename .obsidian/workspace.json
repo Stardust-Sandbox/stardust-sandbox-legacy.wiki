@@ -22,8 +22,23 @@
               "icon": "lucide-file",
               "title": "_Sidebar"
             }
+          },
+          {
+            "id": "65104055fe07d5af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_Sidebar.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "_Sidebar"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -164,10 +179,26 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "34744ec991f8ea3b",
+  "active": "65104055fe07d5af",
   "lastOpenFiles": [
-    "Development/Building/MacOS.md",
+    "Home.md",
+    "Licensing.md",
     "_Sidebar.md",
+    "Frequently_Asked_Questions.md",
+    "Credits.md",
+    "Changelog.md",
+    "Compiling.md",
+    "Compiling_for_MacOS.md",
+    "Compiling_for_Linux.md",
+    "Compiling_for_Windows.md",
+    "Compiling_the_Game.md",
+    "Development_Setup.md",
+    "Translation_Guide.md",
+    "Contribution_Guide.md",
+    "Repository.md",
+    "Gameplay_Manual.md",
+    "Game_Elements.md",
+    "Development/Building/MacOS.md",
     "Development/Building/Linux.md",
     "Development/Building/Windows.md",
     "Development/Building/Introduction.md",
@@ -176,25 +207,9 @@
     "Contributions/Contribution_Guide.md",
     "Contributions/Repository.md",
     "GameContent/Elements/Game_Elements.md",
-    "GameContent/Gameplay_Manual.md",
     "Development/Building",
     "Development",
-    "Licensing.md",
     "Contributions",
-    "Gameplay_Manual.md",
-    "FAQ.md",
-    "Credits.md",
-    "Changelog.md",
-    "Home.md",
-    "GameContent/Elements/Categories/Walls/Walls_(category).md",
-    "GameContent/Elements/Categories/Walls/Wall_(element).md",
-    "GameContent/Elements/Categories/Solids/Wood_(element).md",
-    "GameContent/Elements/Categories/Solids/Tree_Leaf_(element).md",
-    "GameContent/Elements/Categories/Solids/Solids_(category).md",
-    "GameContent/Elements/Categories/Solids/Red_Brick_(element).md",
-    "GameContent/Elements/Categories/Solids/Mounting_Block_(element).md",
-    "GameContent/Elements/Categories/Solids/Lamp_(element).md",
-    "GameContent/Elements/Categories/Solids/Iron_(element).md",
     "GameContent/Elements/Categories/Energies",
     "GameContent/Elements/Categories/Walls",
     "GameContent/Elements/Categories/Solids",
