@@ -6,6 +6,10 @@
 - [✨ Credits](Credits)
 - [🪐 Planning](https://github.com/users/Starciad/projects/4/views/1)
 
+## 🎮 Game Content
+
+- [🧩 Items](Items)
+
 ## 🌐 Links & Downloads
 
 - [🛒 Itch.io Store Page](https://starciad.itch.io/stardust-sandbox)

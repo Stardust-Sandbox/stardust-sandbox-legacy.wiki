@@ -29,12 +29,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Items.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_Sidebar"
+              "title": "Items"
             }
           }
         ],
@@ -181,6 +181,8 @@
   },
   "active": "0034d0cd00fcd5b3",
   "lastOpenFiles": [
+    "_Sidebar.md",
+    "Items.md",
     "Changelog.md",
     "Licensing.md",
     "Home.md",
@@ -190,7 +192,6 @@
     "Credits.md",
     "Contributing-to-the-Project-with-Coding.md",
     "Contributing-to-the-Project.md",
-    "_Sidebar.md",
     "Contributing-Code-Style.md",
     "Contributing-Good-Practices.md",
     "Compiling-the-Game.md",
@@ -206,7 +207,6 @@
     "cc-by-nc-sa-image.md",
     "[LMMS.md",
     "Translation-Guide.md",
-    "Compiling_the_Game.md",
     "Development/Building",
     "Development",
     "Contributions",
