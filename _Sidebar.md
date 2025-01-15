@@ -6,11 +6,6 @@
 - [✨ Credits](Credits)
 - [🪐 Planning](https://github.com/users/Starciad/projects/4/views/1)
 
-## 🎮 Game Content
-
-- [🧩 Elements Overview](Game-Elements)
-- [📘 Gameplay Manual](Gameplay-Manual)
-
 ## 🌐 Links & Downloads
 
 - [🛒 Itch.io Store Page](https://starciad.itch.io/stardust-sandbox)
@@ -18,11 +13,8 @@
 
 ## 🤝 Contributions
 
-- [📂 Project Repository](Project-Repository)
 - [🛠️ Contribution Guide](Contributing-to-the-Project)
 	- [👨‍💻 Coding](Contributing-to-the-Project-with-Coding)
-	- [📜 Translation](Contributing-to-the-Project-with-Translation)
-	- [💲 Financially](Contributing-to-the-Project-Financially)
 
 ## 🛠️ Development Guides
 
