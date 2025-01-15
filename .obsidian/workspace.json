@@ -22,23 +22,8 @@
               "icon": "lucide-file",
               "title": "_Sidebar"
             }
-          },
-          {
-            "id": "4fa17742d9787a58",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Contributing-to-the-Project.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Contributing-to-the-Project"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -179,33 +164,33 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "4fa17742d9787a58",
+  "active": "34744ec991f8ea3b",
   "lastOpenFiles": [
+    "Game-Elements.md",
+    "Gameplay-Manual.md",
+    "_Sidebar.md",
+    "Compiling-the-Game.md",
+    "Development-Setup.md",
+    "Game-Platforms.md",
+    "Compiling-for-Windows.md",
+    "Compiling-for-Linux.md",
+    "Compiling-for-MacOS.md",
+    "Contributing-to-the-Project.md",
+    "Project-Repository.md",
+    "Contributing-to-the-Project-with-Translation.md",
+    "Contributing-to-the-Project-Financially.md",
     "Contributing-to-the-Project-with-Coding.md",
     "Contributing-Good-Practices.md",
     "Contributing-Code-Style.md",
-    "Contributing-to-the-Project.md",
-    "_Sidebar.md",
-    "Compiling-the-Game.md",
     "Code-Style.md",
-    "Sem título.md",
-    "Contributing-to-the-Project-Financially.md",
-    "Contributing-to-the-Project-with-Translation.md",
     "Changelog.md",
     "Home.md",
     "Credits.md",
     "Licensing.md",
     "cc-by-nc-sa-image.md",
-    "Project-Repository.md",
-    "Development-Setup.md",
     "Frequently-Asked-Questions.md",
     "[LMMS.md",
     "Translation-Guide.md",
-    "Gameplay-Manual.md",
-    "Game-Elements.md",
-    "Compiling-for-Windows.md",
-    "Compiling-for-MacOS.md",
-    "Compiling-for-Linux.md",
     "Compiling_the_Game.md",
     "Development/Building",
     "Development",

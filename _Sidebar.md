@@ -23,7 +23,6 @@
 	- [👨‍💻 Coding](Contributing-to-the-Project-with-Coding)
 	- [📜 Translation](Contributing-to-the-Project-with-Translation)
 	- [💲 Financially](Contributing-to-the-Project-Financially)
-- [🌍 Translation Guide](Translation-Guide)
 
 ## 🛠️ Development Guides
 
