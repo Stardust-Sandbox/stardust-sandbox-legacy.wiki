@@ -22,6 +22,7 @@
 
 ## 🛠️ Development Guides
 
+- [🔎 Using Scripts](Using-Scripts)
 - [💻 Development Setup](Development-Setup)
 - [🏗️ Compiling the Game](Compiling-the-Game)
 	- [🔷 Windows](Compiling-for-Windows)
