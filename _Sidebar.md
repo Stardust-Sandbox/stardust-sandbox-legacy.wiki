@@ -22,6 +22,8 @@
 
 ## 🛠️ Development Guides
 
+- [🎈 Repository Structure](Repository-Structure)
+- [📼 Project Structure](Project-Structure)
 - [🔎 Using Scripts](Using-Scripts)
 - [💻 Development Setup](Development-Setup)
 - [🏗️ Compiling the Game](Compiling-the-Game)
