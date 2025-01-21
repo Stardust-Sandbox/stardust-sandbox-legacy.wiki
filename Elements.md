@@ -2,8 +2,6 @@ The elements in *Stardust Sandbox* form a network of items that can be used on t
 
 This page provides a comprehensive overview of the elements currently available in the game. The list is continuously updated as new content is added.
 
----
-
 ## Index
 
 1. [Powders](#powders)  
@@ -37,8 +35,6 @@ This page provides a comprehensive overview of the elements currently available 
     5.1 [Wall](#wall)  
 6. [Energies](#energies)  
     6.1 [Fire](#fire)  
-
----
 
 ## Content
 
