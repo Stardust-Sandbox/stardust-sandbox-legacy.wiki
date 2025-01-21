@@ -9,6 +9,7 @@
 ## 🎮 Game Content
 
 - [🧩 Items](Items)
+	- [⌛ Elements](Elements)
 
 ## 🌐 Links & Downloads
 

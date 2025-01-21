@@ -3,3 +3,4 @@ Welcome to the update changelog for Stardust Sandbox! Here, you will find releva
 ## Versions
 
 - v1.0.0.0: <https://github.com/Starciad/StardustSandbox/releases/tag/v1.0.0.0>.
+- v1.1.0.0: <https://github.com/Starciad/StardustSandbox/releases/tag/v1.1.0.0>.

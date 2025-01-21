@@ -1,0 +1,1 @@
+Stardust Sandbox • (c) 2024 Davi "Starciad" Fernandes | [Home](Home) • [Itch.io Store Page](https://starciad.itch.io/stardust-sandbox) • [Stable Releases (GitHub)](https://github.com/Starciad/StardustSandbox/releases) • [Contributor Guide](Contributing-to-the-Project)
