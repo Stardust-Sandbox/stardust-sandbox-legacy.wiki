@@ -4,37 +4,51 @@ This page provides a comprehensive overview of the elements currently available 
 
 ## Index
 
-1. [Powders](#powders)  
-    1.1 [Dirt](#dirt)  
-    1.2 [Mud](#mud)  
-    1.3 [Stone](#stone)  
-    1.4 [Grass](#grass)  
-    1.5 [Ice](#ice)  
-    1.6 [Sand](#sand)  
-    1.7 [Snow](#snow)  
-    1.8 [Corruption (powder)](#corruption-powder)  
-2. [Liquids](#liquids)  
-    2.1 [Water](#water)  
-    2.2 [Lava](#lava)  
-    2.3 [Acid](#acid)  
-    2.4 [Corruption (liquid)](#corruption-liquid)  
-3. [Gases](#gases)  
-    3.1 [Corruption (gas)](#corruption-gas)  
-    3.2 [Steam](#steam)  
-    3.3 [Smoke](#smoke)  
-4. [Solids](#solids)  
-    4.1 [Glass](#glass)  
-    4.2 [Iron](#iron)  
-    4.3 [Wood](#wood)  
-    4.4 [Corruption (solid)](#corruption-solid)  
-    4.5 [Red Brick](#red-brick)  
-    4.6 [Tree Leaf](#tree-leaf)  
-    4.7 [Mounting Block](#mounting-block)  
-    4.8 [Lamp](#lamp)  
-5. [Walls](#walls)  
-    5.1 [Wall](#wall)  
-6. [Energies](#energies)  
-    6.1 [Fire](#fire)  
+1. [Powders](#powders)
+	1.1. [Dirt](#dirt)
+	1.2. [Mud](#mud)
+	1.3. [Stone](#stone)
+	1.4. [Grass](#grass)
+	1.5. [Ice](#ice)
+	1.6. [Sand](#sand)
+	1.7. [Snow](#snow)
+	1.8. [Corruption (powder)](#corruption-powder)
+	1.9. [Salt](#salt)
+2. [Liquids](#liquids)
+	2.1. [Water](#water)
+	2.2. [Lava](#lava)
+	2.3. [Acid](#acid)
+	2.4. [Corruption (liquid)](#corruption-liquid)
+	2.5. [Oil](#oil)
+	2.6. [Saltwater](#saltwater)
+3. [Gases](#gases)
+	3.1. [Corruption (gas)](#corruption-gas)
+	3.2. [Steam](#steam)
+	3.3. [Smoke](#smoke)
+4. [Solids](#solids)
+	4.1. [Glass](#glass)
+	4.2. [Iron](#iron)
+	4.3. [Wood](#wood)
+	4.4. [Corruption (solid)](#corruption-solid)
+	4.5. [Red Brick](#red-brick)
+	4.6. [Tree Leaf](#tree-leaf)
+	4.7. [Mounting Block](#mounting-block)
+	4.8. [Lamp](#lamp)
+	4.9. [Wall](#wall)
+	4.10. [Dry Sponge](#dry-sponge)
+	4.11. [Wet Sponge](#wet-sponge)
+	4.12. [Gold](#gold)
+	4.13. [Heater](#heater)
+	4.14. [Freezer](#freezer)
+5. [Energies](#energies)
+	5.1. [Fire](#fire)
+6. [Explosives](#explosives)
+	6.1. [Bomb](#bomb)
+	6.2. [Dynamite](#dynamite)
+	6.3. [TNT](#tnt)
+7. [Specials](#specials)
+	7.1. [Void](#void)
+	7.2. [Clone](#clone)
 
 ## Content
 
@@ -74,6 +88,10 @@ Accumulated ice crystals in light flakes. Melts into water when exposed to heat.
 
 An unstable substance that spreads and infects corruptible materials, causing irreversible destruction.
 
+#### Salt
+
+A white, crystalline powder formed by small, shiny grains. Dissolves when it comes into contact with water.
+
 ---
 
 ### Liquids
@@ -82,7 +100,7 @@ Liquids are viscous elements that move more freely compared to [Powders](#powder
 
 #### Water
 
-Essential and fluid liquid with dynamic behavior. It can freeze, evaporate, and extinguish fires.
+An essential and fluid liquid with dynamic behavior. It can freeze, evaporate, and extinguish fires.
 
 #### Lava
 
@@ -95,6 +113,14 @@ A highly corrosive liquid that dissolves materials rapidly on contact.
 #### Corruption (liquid)
 
 A highly contaminating liquid substance that flows freely and corrupts everything it touches.
+
+#### Oil
+
+A dark and thick, highly flammable liquid. It has a relatively low density.
+
+#### Saltwater
+
+A slightly blue and translucent liquid with particles of [Salt](#salt) floating in its composition.
 
 ---
 
@@ -152,15 +178,29 @@ A functional and decorative block available in vibrant colors. Flammable, it add
 
 A light source capable of illuminating surroundings and highlighting details. Durable and fixed, perfect for areas requiring constant clarity.
 
----
-
-### Walls
-
-Walls are special elements recognized for being indestructible by nature.
-
 #### Wall
 
 An impenetrable, solid barrier. Resistant to natural forces and unaffected by other elements.
+
+#### Dry Sponge
+
+A dry sponge that can absorb liquids in a 3x3 area. It is highly flammable.
+
+#### Wet Sponge
+
+A wet sponge. Its density is slightly greater than a dry sponge, making it difficult to ignite in this state. If dry sponges are placed below, it will always reposition itself to the lowest point. It can be dried by heating.
+
+#### Gold
+
+A bright yellow, soft, and malleable metal.
+
+#### Heater
+
+A specialized device that consistently heats all nearby elements.
+
+#### Freezer
+
+A specialized device that consistently cools all nearby elements.
 
 ---
 
@@ -171,3 +211,35 @@ Energy elements are highly varied, encompassing natural forces or unique materia
 #### Fire
 
 A manifestation of heat and energy, rapidly consuming flammable materials and spreading destruction with intense speed.
+
+---
+
+### Explosives
+
+**Explosives** are destructive elements designed to cause powerful reactions. They release energy in the form of heat, shockwaves, and debris upon activation, often impacting their surroundings with a high level of destruction. Explosives vary in intensity and activation conditions, such as contact with fire or extreme heat, and are ideal for clearing large areas or triggering chain reactions.
+
+#### Bomb
+
+A not-so-powerful bomb that explodes upon colliding with neighboring elements.
+
+#### Dynamite
+
+An explosive that causes a massive explosion with a large destruction radius, affecting extensive areas and creating significant debris and secondary effects. It only explodes when exposed to high temperatures or comes into contact with hot elements like lava or fire.
+
+#### TNT
+
+Performs a moderate explosion with great destructive power, primarily affecting solids and leaving remnants of smoke and fire. It only explodes when exposed to high temperatures or comes into contact with hot elements like lava or fire.
+
+---
+
+### Specials
+
+Unique and highly specialized elements that do not conform to the typical behaviors of powders, liquids, gases or solids. These elements serve specific and often transformative purposes.
+
+#### Void
+
+An element that absorbs and destroys everything it touches.
+
+#### Clone
+
+An element that, upon contact with a neighboring element, will generate it infinitely until the cloner is destroyed or removed.

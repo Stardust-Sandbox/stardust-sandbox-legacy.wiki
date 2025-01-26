@@ -24,7 +24,7 @@
             }
           },
           {
-            "id": "ae854f36193967a9",
+            "id": "28f5aa4c5db9fb9e",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -179,12 +179,13 @@
       "command-palette:Abrir paleta de comandos": false
     }
   },
-  "active": "ae854f36193967a9",
+  "active": "28f5aa4c5db9fb9e",
   "lastOpenFiles": [
+    "dry-sponge.md",
+    "Elements.md",
     "_Sidebar.md",
     "Contributing-to-the-Project.md",
     "_Footer.md",
-    "Elements.md",
     "Items.md",
     "Changelog.md",
     "Project-Structure.md",
@@ -206,7 +207,6 @@
     "Contributing-to-the-Project-Financially.md",
     "Project-Repository.md",
     "Gameplay-Manual.md",
-    "Game-Elements.md",
     "Development/Building",
     "Development",
     "Contributions",
