@@ -5,50 +5,51 @@ This page provides a comprehensive overview of the elements currently available 
 ## Index
 
 1. [Powders](#powders)
-	1.1. [Dirt](#dirt)
-	1.2. [Mud](#mud)
-	1.3. [Stone](#stone)
-	1.4. [Grass](#grass)
-	1.5. [Ice](#ice)
-	1.6. [Sand](#sand)
-	1.7. [Snow](#snow)
-	1.8. [Corruption (powder)](#corruption-powder)
-	1.9. [Salt](#salt)
-2. [Liquids](#liquids)
-	2.1. [Water](#water)
-	2.2. [Lava](#lava)
-	2.3. [Acid](#acid)
-	2.4. [Corruption (liquid)](#corruption-liquid)
-	2.5. [Oil](#oil)
-	2.6. [Saltwater](#saltwater)
-3. [Gases](#gases)
-	3.1. [Corruption (gas)](#corruption-gas)
-	3.2. [Steam](#steam)
-	3.3. [Smoke](#smoke)
-4. [Solids](#solids)
-	4.1. [Glass](#glass)
-	4.2. [Iron](#iron)
-	4.3. [Wood](#wood)
-	4.4. [Corruption (solid)](#corruption-solid)
-	4.5. [Red Brick](#red-brick)
-	4.6. [Tree Leaf](#tree-leaf)
-	4.7. [Mounting Block](#mounting-block)
-	4.8. [Lamp](#lamp)
-	4.9. [Wall](#wall)
-	4.10. [Dry Sponge](#dry-sponge)
-	4.11. [Wet Sponge](#wet-sponge)
-	4.12. [Gold](#gold)
-	4.13. [Heater](#heater)
-	4.14. [Freezer](#freezer)
-5. [Energies](#energies)
-	5.1. [Fire](#fire)
-6. [Explosives](#explosives)
-	6.1. [Bomb](#bomb)
-	6.2. [Dynamite](#dynamite)
-	6.3. [TNT](#tnt)
-7. [Specials](#specials)
-	7.1. [Void](#void)
-	7.2. [Clone](#clone)
+	1. [Dirt](#dirt)
+	2. [Mud](#mud)
+	3. [Stone](#stone)
+	4. [Grass](#grass)
+	5. [Ice](#ice)
+	6. [Sand](#sand)
+	7. [Snow](#snow)
+	8. [Corruption (powder)](#corruption-powder)
+	9. [Salt](#salt)
+3. [Liquids](#liquids)
+	1. [Water](#water)
+	2. [Lava](#lava)
+	3. [Acid](#acid)
+	4. [Corruption (liquid)](#corruption-liquid)
+	5. [Oil](#oil)
+	6. [Saltwater](#saltwater)
+5. [Gases](#gases)
+	1. [Corruption (gas)](#corruption-gas)
+	2. [Steam](#steam)
+	3. [Smoke](#smoke)
+7. [Solids](#solids)
+	1. [Glass](#glass)
+	2. [Iron](#iron)
+	3. [Wood](#wood)
+	4. [Corruption (solid)](#corruption-solid)
+	5. [Red Brick](#red-brick)
+	6. [Tree Leaf](#tree-leaf)
+	7. [Mounting Block](#mounting-block)
+	8. [Lamp](#lamp)
+	9. [Wall](#wall)
+	10. [Dry Sponge](#dry-sponge)
+	11. [Wet Sponge](#wet-sponge)
+	12. [Gold](#gold)
+9. [Energies](#energies)
+	1. [Fire](#fire)
+10. [Explosives](#explosives)
+	1. [Bomb](#bomb)
+	2. [Dynamite](#dynamite)
+	3. [TNT](#tnt)
+12. [Technologies](#technologies)
+	1. [Heater](#heater)
+	2. [Freezer](#freezer)
+13. [Specials](#specials)
+	1. [Void](#void)
+	1. [Clone](#clone)
 
 ## Content
 
@@ -194,14 +195,6 @@ A wet sponge. Its density is slightly greater than a dry sponge, making it diffi
 
 A bright yellow, soft, and malleable metal.
 
-#### Heater
-
-A specialized device that consistently heats all nearby elements.
-
-#### Freezer
-
-A specialized device that consistently cools all nearby elements.
-
 ---
 
 ### Energies
@@ -229,6 +222,21 @@ An explosive that causes a massive explosion with a large destruction radius, af
 #### TNT
 
 Performs a moderate explosion with great destructive power, primarily affecting solids and leaving remnants of smoke and fire. It only explodes when exposed to high temperatures or comes into contact with hot elements like lava or fire.
+
+---
+
+### Technologies
+
+Special elements designed to perform automated functions, providing convenience and automation for various scenarios within the game. These elements not only simplify specific tasks but can also interact with each other, sharing a common theme. They form a comprehensive set of versatile artifacts, capable of assisting with a wide range of creations, offering powerful tools for players to explore their creativity.
+
+#### Heater
+
+A specialized device that consistently heats all nearby elements.
+
+#### Freezer
+
+A specialized device that consistently cools all nearby elements.
+
 
 ---
 
