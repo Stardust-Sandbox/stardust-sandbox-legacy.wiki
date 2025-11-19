@@ -9,7 +9,7 @@
 ## 🎮 Game Content
 
 - [🧩 Items](Items)
-	- [⌛ Elements](Elements)
+  - [⌛ Elements](Elements)
 
 ## 🌐 Links & Downloads
 
@@ -19,7 +19,7 @@
 ## 🤝 Contributions
 
 - [🛠️ Contribution Guide](Contributing-to-the-Project)
-	- [👨‍💻 Coding](Contributing-to-the-Project-with-Coding)
+  - [👨‍💻 Coding](Contributing-to-the-Project-with-Coding)
 
 ## 🛠️ Development Guides
 
@@ -28,9 +28,7 @@
 - [🔎 Using Scripts](Using-Scripts)
 - [💻 Development Setup](Development-Setup)
 - [🏗️ Compiling the Game](Compiling-the-Game)
-	- [🔷 Windows](Compiling-for-Windows)
-	- [🐧 Linux](Compiling-for-Linux)
-	- [🍎 MacOS](Compiling-for-MacOS)
+  - [🔷 Windows](Compiling-for-Windows)
 
 ## 📖 Additional Resources
 

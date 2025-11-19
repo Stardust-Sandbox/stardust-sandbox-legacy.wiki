@@ -29,7 +29,7 @@ If you attempt to work with the `main` branch, be prepared to encounter potentia
 To contribute effectively and stay informed about the project's progress, you should:
 
 1. **Review Open Issues**: Visit the [Issues](https://github.com/Starciad/StardustSandbox/issues) section to see the current tasks, bugs, and feature requests. This will help you identify areas where your contributions are most needed.
-   
+
 2. **Check the Planning Board**: The [Planning Board](https://github.com/Starciad/StardustSandbox/projects) provides an overview of ongoing work, priorities, and project milestones. Use it to understand the project's direction and align your contributions accordingly.
 
 By adhering to this workflow and actively engaging with the project, you can ensure your contributions are meaningful, relevant, and aligned with the project's goals.
