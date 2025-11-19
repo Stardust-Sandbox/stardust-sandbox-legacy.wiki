@@ -19,7 +19,7 @@ Before using this script, ensure that the following prerequisites are met:
 Run the script with the following command in **PowerShell**:
 
 ```bash
-./publish_all.ps1
+./publish.ps1
 ```
 
 #### Description
