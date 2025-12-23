@@ -17,18 +17,6 @@ Check your code to ensure that you are not using reflection or libraries that re
 
 Runtime code generation, such as using `IL emit`, should be avoided. It adds complexity and can introduce hard-to-debug issues. Always try to pre-compile as much of your code as possible and avoid mechanisms that depend on dynamic code generation.
 
-### Third-party libraries
-
-Many third-party libraries use reflection or dynamic code generation, which can harm game performance. Libraries dealing with parsing, such as JSON or XML, are particularly prone to this issue.
-
-When selecting external libraries, prioritize those known for good performance optimization compatibility and that do not use reflection or dynamic generation. For instance, we choose lightweight libraries such as `TurboXML` and `TinyJSON` instead of heavier ones like `Newtonsoft JSON`.
-
-Any new dependency addition should be pre-announced and submitted for discussion regarding its necessity and utility to the project.
-
-### Avoid system calls
-
-Direct calls to the operating system, such as kernel commands or system-specific functions, should be avoided. These make the code less portable and can introduce compatibility issues.
-
 ## Tips
 
 ### Avoid LINQ
