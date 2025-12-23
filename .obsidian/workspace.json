@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Elements.md",
+                "file": "Tools.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Elements"
+              "title": "Tools"
             }
           }
         ]
@@ -164,10 +164,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "de11f6198dbef99e",
+  "active": "38f28444718fee0f",
   "lastOpenFiles": [
-    "Items.md",
     "Elements.md",
+    "Tools.md",
+    "Items.md",
     "_Sidebar.md",
     "Compiling-for-Linux.md",
     "Compiling-for-Windows.md",
@@ -191,7 +192,6 @@
     "Compiling-for-MacOS.md",
     "Contributing-to-the-Project-Financially.md",
     "Project-Repository.md",
-    "Gameplay-Manual.md",
     "Development/Building",
     "Development",
     "Contributions",

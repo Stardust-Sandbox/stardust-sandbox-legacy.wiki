@@ -10,6 +10,7 @@
 
 - [🧩 Items](Items)
   - [⌛ Elements](Elements)
+  - [🛠 Tools](Tools)
 
 ## 🌐 Links & Downloads
 

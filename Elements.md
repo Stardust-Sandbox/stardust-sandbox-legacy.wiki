@@ -1,4 +1,4 @@
-The elements in *Stardust Sandbox* form a network of items that can be used on the game’s canvas. Each element has unique components and properties and can interact dynamically with other elements. These aspects form the foundation of the game and justify its title as a "falling-sand game," as this mechanic is the central characteristic of this type of project.
+The elements in *Stardust Sandbox* form a network of items that can be used on the game's canvas. Each element has unique components and properties and can interact dynamically with other elements. These aspects form the foundation of the game and justify its title as a "falling-sand game," as this mechanic is the central characteristic of this type of project.
 
 This page provides a comprehensive overview of the elements currently available in the game. The list is continuously updated as new content is added.
 
@@ -14,18 +14,34 @@ This page provides a comprehensive overview of the elements currently available 
 	7. [Snow](#snow)
 	8. [Corruption (powder)](#corruption-powder)
 	9. [Salt](#salt)
-3. [Liquids](#liquids)
+	10. [Fertile Soil](#fertile-soil)
+2. [Liquids](#liquids)
 	1. [Water](#water)
 	2. [Lava](#lava)
 	3. [Acid](#acid)
 	4. [Corruption (liquid)](#corruption-liquid)
 	5. [Oil](#oil)
 	6. [Saltwater](#saltwater)
-5. [Gases](#gases)
+	7. [Black Paint](#black-paint)
+	8. [White Paint](#white-paint)
+	9. [Red Paint](#red-paint)
+	10. [Orange Paint](#orange-paint)
+	11. [Yellow Paint](#yellow-paint)
+	12. [Green Paint](#green-paint)
+	13. [Blue Paint](#blue-paint)
+	14. [Gray Paint](#gray-paint)
+	15. [Violet Paint](#violet-paint)
+	16. [Brown Paint](#brown-paint)
+	17. [Mercury](#mercury)
+3. [Gases](#gases)
 	1. [Corruption (gas)](#corruption-gas)
 	2. [Steam](#steam)
 	3. [Smoke](#smoke)
-7. [Solids](#solids)
+	4. [Anti-Corruption](#anti-corruption)
+	5. [Cloud](#cloud)
+	6. [Charged Cloud](#charged-cloud)
+	7. [Liquefied Petroleum Gas](#liquefied-petroleum-gas)
+4. [Solids](#solids)
 	1. [Glass](#glass)
 	2. [Iron](#iron)
 	3. [Wood](#wood)
@@ -38,18 +54,50 @@ This page provides a comprehensive overview of the elements currently available 
 	10. [Dry Sponge](#dry-sponge)
 	11. [Wet Sponge](#wet-sponge)
 	12. [Gold](#gold)
-9. [Energies](#energies)
+	13. [Dry Black Wool](#dry-black-wool)
+	14. [Dry White Wool](#dry-white-wool)
+	15. [Dry Red Wool](#dry-red-wool)
+	16. [Dry Orange Wool](#dry-orange-wool)
+	17. [Dry Yellow Wool](#dry-yellow-wool)
+	18. [Dry Green Wool](#dry-green-wool)
+	19. [Dry Gray Wool](#dry-gray-wool)
+	20. [Dry Blue Wool](#dry-blue-wool)
+	21. [Dry Violet Wool](#dry-violet-wool)
+	22. [Dry Brown Wool](#dry-brown-wool)
+	23. [Wet Black Wool](#wet-black-wool)
+	24. [Wet White Wool](#wet-white-wool)
+	25. [Wet Red Wool](#wet-red-wool)
+	26. [Wet Orange Wool](#wet-orange-wool)
+	27. [Wet Yellow Wool](#wet-yellow-wool)
+	28. [Wet Green Wool](#wet-green-wool)
+	29. [Wet Gray Wool](#wet-gray-wool)
+	30. [Wet Blue Wool](#wet-blue-wool)
+	31. [Wet Violet Wool](#wet-violet-wool)
+	32. [Wet Brown Wool](#wet-brown-wool)
+	33. [Obsidian](#obsidian)
+5. [Energies](#energies)
 	1. [Fire](#fire)
-10. [Explosives](#explosives)
+	2. [Lightning](#lightning)
+6. [Explosives](#explosives)
 	1. [Bomb](#bomb)
 	2. [Dynamite](#dynamite)
 	3. [TNT](#tnt)
-12. [Technologies](#technologies)
+	4. [Gunpowder](#gunpowder)
+7. [Technologies](#technologies)
 	1. [Heater](#heater)
 	2. [Freezer](#freezer)
-13. [Specials](#specials)
+	3. [Upward Pusher](#upward-pusher)
+	4. [Rightward Pusher](#rightward-pusher)
+	5. [Downward Pusher](#downward-pusher)
+	6. [Leftward Pusher](#leftward-pusher)
+8. [Specials](#specials)
 	1. [Void](#void)
-	1. [Clone](#clone)
+	2. [Clone](#clone)
+	3. [Devourer](#devourer)
+9. [Vegetation](#vegetation)
+	1. [Seed](#seed)
+	2. [Sapling](#sapling)
+	3. [Moss](#moss)
 
 ## Content
 
@@ -93,6 +141,10 @@ An unstable substance that spreads and infects corruptible materials, causing ir
 
 A white, crystalline powder formed by small, shiny grains. Dissolves when it comes into contact with water.
 
+#### Fertile Soil
+
+Rich, nutrient-dense soil ideal for accelerated plant growth. Provides optimal conditions for vegetation to thrive and spread quickly.
+
 ---
 
 ### Liquids
@@ -123,11 +175,55 @@ A dark and thick, highly flammable liquid. It has a relatively low density.
 
 A slightly blue and translucent liquid with particles of [Salt](#salt) floating in its composition.
 
+#### Black Paint
+
+A dark pigmented liquid used for coloring and decoration. Spreads fluidly and dries upon contact with solids.
+
+#### White Paint
+
+A light pigmented liquid for creative designs. Blends smoothly and adds vibrant contrast to constructions.
+
+#### Red Paint
+
+A vivid crimson liquid pigment. Flows freely and creates striking visual effects when applied.
+
+#### Orange Paint
+
+A warm-toned pigmented liquid. Mixes well with other paints and provides bright coloration.
+
+#### Yellow Paint
+
+A bright, cheerful pigmented liquid. Ideal for highlighting and adding luminous details to designs.
+
+#### Green Paint
+
+A natural-toned pigmented liquid. Blends well with vegetation elements and creates harmonious color schemes.
+
+#### Blue Paint
+
+A cool-toned pigmented liquid. Flows smoothly and creates calming visual atmospheres.
+
+#### Gray Paint
+
+A neutral pigmented liquid. Versatile for shading and creating sophisticated color palettes.
+
+#### Violet Paint
+
+A deep purple pigmented liquid. Creates rich, artistic effects when applied to surfaces.
+
+#### Brown Paint
+
+An earthy-toned pigmented liquid. Complements natural elements and adds warmth to designs.
+
+#### Mercury
+
+A dense, silvery liquid metal that flows uniquely. Highly conductive and resistant to most chemical reactions.
+
 ---
 
 ### Gases
 
-Gases are elements that have the ability to float and move more fluidly across the game’s canvas. They have extremely low density compared to other types of elements, causing them to rise.
+Gases are elements that have the ability to float and move more fluidly across the game's canvas. They have extremely low density compared to other types of elements, causing them to rise.
 
 #### Corruption (gas)
 
@@ -140,6 +236,22 @@ Hot water vapor that rises quickly and disperses into the air.
 #### Smoke
 
 A byproduct of combustion that rises slowly, obscuring the air and signaling fire or burning.
+
+#### Anti-Corruption
+
+A cleansing gas that neutralizes and eliminates corruption, restoring contaminated areas to their original state.
+
+#### Cloud
+
+A light, fluffy gaseous element that drifts slowly through the air. Aesthetic and non-reactive.
+
+#### Charged Cloud
+
+An energized cloud formation capable of conducting and storing electrical energy. Interacts dynamically with lightning.
+
+#### Liquefied Petroleum Gas
+
+A pressurized, highly flammable gas. Expands rapidly when ignited and creates powerful explosions.
 
 ---
 
@@ -195,6 +307,90 @@ A wet sponge. Its density is slightly greater than a dry sponge, making it diffi
 
 A bright yellow, soft, and malleable metal.
 
+#### Dry Black Wool
+
+A soft, fibrous black fabric block. Lightweight and flammable, ideal for decorative constructions.
+
+#### Dry White Wool
+
+A light, fluffy white fabric block. Easy to place and highly flammable for creative designs.
+
+#### Dry Red Wool
+
+A vibrant red fabric block. Soft and absorbent, adds color to constructions.
+
+#### Dry Orange Wool
+
+A warm orange fabric block. Flammable and versatile for building projects.
+
+#### Dry Yellow Wool
+
+A bright yellow fabric block. Creates cheerful color accents and burns readily.
+
+#### Dry Green Wool
+
+A natural green fabric block. Blends well with vegetation and adds organic aesthetics.
+
+#### Dry Gray Wool
+
+A neutral gray fabric block. Practical for neutral-toned constructions.
+
+#### Dry Blue Wool
+
+A cool blue fabric block. Creates calm atmospheres and is highly flammable.
+
+#### Dry Violet Wool
+
+A deep purple fabric block. Adds artistic flair and burns easily.
+
+#### Dry Brown Wool
+
+An earthy brown fabric block. Complements natural designs and is flammable.
+
+#### Wet Black Wool
+
+A water-saturated black wool block. Difficult to ignite due to moisture content. Can be dried by heating.
+
+#### Wet White Wool
+
+A water-soaked white wool block. Resistant to fire while wet. Drying restores flammability.
+
+#### Wet Red Wool
+
+A moisture-laden red wool block. Protected from flames while wet by its water content.
+
+#### Wet Orange Wool
+
+A damp orange wool block. Fire-resistant in this state until dried.
+
+#### Wet Yellow Wool
+
+A water-absorbed yellow wool block. Suppresses fire exposure while maintaining moisture.
+
+#### Wet Green Wool
+
+A saturated green wool block. Protected from combustion while wet.
+
+#### Wet Gray Wool
+
+A moisture-filled gray wool block. Becomes fire-resistant when wet.
+
+#### Wet Blue Wool
+
+A water-soaked blue wool block. Fireproof until dried through heating.
+
+#### Wet Violet Wool
+
+A damp purple wool block. Fire-resistant while maintaining wet state.
+
+#### Wet Brown Wool
+
+A saturated brown wool block. Protected from flames while wet.
+
+#### Obsidian
+
+An extremely hard and durable volcanic glass. Nearly indestructible and resistant to all environmental effects.
+
 ---
 
 ### Energies
@@ -204,6 +400,10 @@ Energy elements are highly varied, encompassing natural forces or unique materia
 #### Fire
 
 A manifestation of heat and energy, rapidly consuming flammable materials and spreading destruction with intense speed.
+
+#### Lightning
+
+A powerful electrical discharge that arcs through the air, striking elements and creating chain reactions. Highly destructive and capable of igniting materials.
 
 ---
 
@@ -223,6 +423,10 @@ An explosive that causes a massive explosion with a large destruction radius, af
 
 Performs a moderate explosion with great destructive power, primarily affecting solids and leaving remnants of smoke and fire. It only explodes when exposed to high temperatures or comes into contact with hot elements like lava or fire.
 
+#### Gunpowder
+
+A finely-ground mixture of combustible materials. Ignites rapidly when exposed to fire or high heat, creating powerful chain reactions and useful for controlled explosions.
+
 ---
 
 ### Technologies
@@ -237,6 +441,21 @@ A specialized device that consistently heats all nearby elements.
 
 A specialized device that consistently cools all nearby elements.
 
+#### Upward Pusher
+
+A directional device that applies upward force to nearby elements, propelling them skyward.
+
+#### Rightward Pusher
+
+A directional device that applies rightward force to nearby elements, pushing them horizontally.
+
+#### Downward Pusher
+
+A directional device that applies downward force to nearby elements, accelerating their descent.
+
+#### Leftward Pusher
+
+A directional device that applies leftward force to nearby elements, pushing them in the opposite direction.
 
 ---
 
@@ -251,3 +470,26 @@ An element that absorbs and destroys everything it touches.
 #### Clone
 
 An element that, upon contact with a neighboring element, will generate it infinitely until the cloner is destroyed or removed.
+
+#### Devourer
+
+A special element that devours all nearby elements. If there are no nearby neighbors, it explodes automatically.
+
+---
+
+### Vegetation
+
+Plant-based elements that grow, spread, and interact with their environment. These elements add natural ecosystems and create dynamic biological systems.
+
+#### Seed
+
+A dormant plant unit that germinates when placed in suitable soil. Develops into saplings with proper conditions.
+
+#### Sapling
+
+A young plant growth stage. Develops further with adequate space and nutrients, eventually maturing into trees.
+
+#### Moss
+
+A soft, spreading plant element that grows on moist surfaces. Non-flammable and adds verdant decoration to designs.
+

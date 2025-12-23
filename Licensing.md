@@ -1,6 +1,6 @@
 ## Project
 
-All game source code is under the **GNU General Public License v3.0** license. See the [LICENSE](https://github.com/Starciad/StardustSandbox/blob/main/LICENSE.txt) file for more details on the license.
+All game source code is under the **GNU General Public License v3.0** license. See the [LICENSE.txt](https://github.com/Starciad/StardustSandbox/blob/main/LICENSE.txt) file for more details on the license.
 
 ## Assets
 
