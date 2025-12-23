@@ -6,7 +6,7 @@ Scripts are small files designed to perform specific functions in the project. T
 
 #### Location
 
-- [publish.ps1](https://github.com/Starciad/StardustSandbox/blob/main/src/Scripts/publish.ps1 "publish.ps1").
+- [publish_all.ps1](https://github.com/Starciad/StardustSandbox/blob/main/src/Scripts/publish_all.ps1).
 
 #### Requirements
 
@@ -19,14 +19,11 @@ Before using this script, ensure that the following prerequisites are met:
 Run the script with the following command in **PowerShell**:
 
 ```bash
-./publish.ps1
+./publish_all.ps1
 ```
 
 #### Description
 
-The **`publish.ps1`** script is designed to automate the process of publishing the game's source code to multiple supported platforms. Its main features include:
-
-1. Compiling the project using the **dotnet CLI** for all supported platforms;
-2. Publishing the project's required **assets** in a systematic and organized manner.
+The **`publish_all.ps1`** script is designed to automate the process of publishing the game's source code to multiple supported platforms. Its main features include compiling the project using the **dotnet CLI** for all supported platforms.
 
 The script's execution time may vary depending on factors such as the project's complexity and the resources available on your machine.
