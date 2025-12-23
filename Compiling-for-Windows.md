@@ -4,17 +4,31 @@ Compiling for Windows is a straightforward process that requires just a few step
 
 ## Preparation
 
-First, select a stable release version. This is important because the `main` branch might contain changes that are incompatible with external assets required for the game. These assets are only available in official release versions.
+First, you need to clone the repository locally on your machine. To do this, use the command below:
 
-Visit the [Releases](https://github.com/Starciad/StardustSandbox/releases/) page on the game's repository to choose a version. Download the source code and its corresponding assets. Once downloaded, extract the files to a directory of your choice.
-
-After extraction, move the `assets` subdirectory (found in `StardustSandbox.v*.assets/`) to the following path:
-
-```txt
-{your chosen directory}/StardustSandbox/src/StardustSandbox/
+```bash
+git clone --recursive--submodules "https://github.com/Starciad/StardustSandbox.git"
 ```
 
-This ensures the assets are correctly integrated into the project.
+The `--recursive--submodules` flag complements the command, causing submodules to be initialized and updated automatically. This is important for synchronization with project assets located in another repository on GitHub.
+
+If you forgot the flag, don't worry! You can follow the sequence of commands below to do the same thing:
+
+```bash
+# Step 1: Clone the repository into the current directory.
+git clone "https://github.com/Starciad/StardustSandbox.git"
+
+# Step 2: Enter the directory.
+cd "StardustSandbox"
+
+# Step 3: Initialize the submodules.
+git submodule init
+
+# Step 4: Update the submodules.
+git submodule update
+```
+
+After that, the assets will be available locally.
 
 ## Compiling
 
@@ -25,7 +39,7 @@ With everything prepared, you can start the compilation process. Choose one of t
 In the `src` directory of the source code, you will find a `.sln` (solution) file with the following naming pattern:
 
 ```txt
-StardustSandbox.Project.sln
+SS.{Platform}.sln
 ```
 
 1. Open the corresponding solution file in Visual Studio 2022.
@@ -40,19 +54,19 @@ If everything goes smoothly, the compilation will complete successfully.
 After extracting the source code, navigate to the `src` directory. Locate the solution file you want to use, following the same naming pattern:
 
 ```txt
-StardustSandbox.Project.sln
+SS.{Platform}.sln
 ```
 
 Open a PowerShell or Command Prompt terminal in the directory and execute the following command to compile the project:
 
 ```ps1
-dotnet build "StardustSandbox.Project.sln"
+dotnet build "SS.Windows.sln"
 ```
 
 To optimize and publish the game, use:
 
 ```ps1
-dotnet publish "StardustSandbox.Project.sln"
+dotnet publish "SS.Windows.sln"
 ```
 
 The process will download the necessary libraries and build all project components. This might take a while, so please wait.
@@ -64,11 +78,11 @@ If everything completes without errors, the game will be successfully compiled.
 After compiling the project, the executable file will be available at:
 
 ```txt
-StardustSandbox/src/StardustSandbox/bin/Debug/StardustSandbox.exe
+StardustSandbox/src/Game/bin/Debug/{runtime}/StardustSandbox.exe
 ```
 
 or
 
 ```txt
-StardustSandbox/src/StardustSandbox/bin/Release/StardustSandbox.exe
+StardustSandbox/src/Game/bin/Release/{runtime}/StardustSandbox.exe
 ```

@@ -29,6 +29,7 @@
 - [💻 Development Setup](Development-Setup)
 - [🏗️ Compiling the Game](Compiling-the-Game)
   - [🔷 Windows](Compiling-for-Windows)
+  - [🐧 Linux](Compiling-for-Linux)
 
 ## 📖 Additional Resources
 

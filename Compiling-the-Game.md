@@ -5,3 +5,4 @@ First, read the [Development Setup](Development-Setup) article to install and pr
 ## Installation Guides
 
 - [Compiling for Windows](Compiling-for-Windows)
+- [Compiling for Linux](Compiling-for-Linux)

@@ -5,3 +5,4 @@ Below, you can find the game's master item categories. Each of these categories 
 ## Categories
 
 - [⌛ Elements](Elements)
+- [🛠 Tools](Tools)
