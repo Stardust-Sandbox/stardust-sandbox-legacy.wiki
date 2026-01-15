@@ -9,4 +9,5 @@ Welcome to the update changelog for Stardust Sandbox! Here, you will find releva
 - v2.0.0.0: <https://github.com/Starciad/StardustSandbox/releases/tag/v2.0.0.0>
 - v2.1.0.0: <https://github.com/Starciad/StardustSandbox/releases/tag/v2.1.0.0>
 - v2.1.1.0: <https://github.com/Starciad/StardustSandbox/releases/tag/v2.1.1.0>
-
+- v2.2.3.1: <https://github.com/Starciad/StardustSandbox/releases/tag/v2.2.3.1>
+- v2.3.0.0: <https://github.com/Starciad/StardustSandbox/releases/tag/v2.3.0.0>
