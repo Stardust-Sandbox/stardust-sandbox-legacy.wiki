@@ -4,5 +4,6 @@ Below, you can find the game's master item categories. Each of these categories 
 
 ## Categories
 
+- [🧬 Actors](Actors)
 - [⌛ Elements](Elements)
 - [🛠 Tools](Tools)
