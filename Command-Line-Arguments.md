@@ -1,5 +1,3 @@
-# Command Line Arguments
-
 This section provides an overview of the command-line arguments available for *Stardust Sandbox*. These arguments allow users to customize the game's behavior when launching it from the terminal or a shortcut.
 
 Each argument can be used to enable or disable specific features, modify settings, or trigger certain actions within the game.
