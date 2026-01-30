@@ -2,22 +2,23 @@ The tools in *Stardust Sandbox* form a comprehensive toolkit that can be used on
 
 This page provides a comprehensive overview of the tools currently available in the game. The list is continuously updated as new content is added.
 
-## Index
+## Table of Contents
 
-1. [Environment](#environment)
-	1. [Heat Tool](#heat-tool)
-	2. [Freeze Tool](#freeze-tool)
-2. [Inks](#inks)
-	1. [Black Ink Tool](#black-ink-tool)
-	2. [White Ink Tool](#white-ink-tool)
-	3. [Red Ink Tool](#red-ink-tool)
-	4. [Orange Ink Tool](#orange-ink-tool)
-	5. [Yellow Ink Tool](#yellow-ink-tool)
-	6. [Green Ink Tool](#green-ink-tool)
-	7. [Blue Ink Tool](#blue-ink-tool)
-	8. [Gray Ink Tool](#gray-ink-tool)
-	9. [Violet Ink Tool](#violet-ink-tool)
-	10. [Brown Ink Tool](#brown-ink-tool)
+- [Table of Contents](#table-of-contents)
+- [Environment](#environment)
+	- [Heat Tool](#heat-tool)
+	- [Freeze Tool](#freeze-tool)
+- [Inks](#inks)
+	- [Black Ink Tool](#black-ink-tool)
+	- [White Ink Tool](#white-ink-tool)
+	- [Red Ink Tool](#red-ink-tool)
+	- [Orange Ink Tool](#orange-ink-tool)
+	- [Yellow Ink Tool](#yellow-ink-tool)
+	- [Green Ink Tool](#green-ink-tool)
+	- [Blue Ink Tool](#blue-ink-tool)
+	- [Gray Ink Tool](#gray-ink-tool)
+	- [Violet Ink Tool](#violet-ink-tool)
+	- [Brown Ink Tool](#brown-ink-tool)
 
 ## Environment
 

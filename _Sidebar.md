@@ -9,12 +9,14 @@
 ## 🎮 Game Content
 
 - [🧩 Items](Items)
+  - [🧬 Actors](Actors)
   - [⌛ Elements](Elements)
   - [🛠 Tools](Tools)
 
 ## 🌐 Links & Downloads
 
 - [🛒 Itch.io Store Page](https://starciad.itch.io/stardust-sandbox)
+- [🛒 Steam Store Page](https://store.steampowered.com/app/4348740/Stardust_Sandbox)
 - [⬇️ Stable Releases (GitHub)](https://github.com/Starciad/StardustSandbox/releases)
 
 ## 🤝 Contributions
