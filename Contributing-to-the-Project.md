@@ -1,8 +1,5 @@
 We are excited to receive your contributions. However, it is crucial to follow guidelines to ensure effective collaboration.
 
-> [!IMPORTANT]  
-> Before contributing, please read and accept the Contributor License Agreement (CLA) available in this repository. This ensures that both you and the project maintain clarity regarding the rights and responsibilities associated with your contributions. You can read the license file by [clicking here](https://github.com/Starciad/StardustSandbox/blob/main/CONTRIBUTOR-LICENSE-AGREEMENT.txt).
-
 ## Introduction
 
 Welcome to the Stardust Sandbox project! A sandbox-style game inspired by the classic "falling-sand" games. This project is open-source, allowing us to receive contributions from the community. Feel free to contribute with whatever you find most relevant and interesting, whether in the game itself or other specific aspects.

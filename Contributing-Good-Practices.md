@@ -17,7 +17,7 @@ Check your code to ensure that you are not using reflection or libraries that re
 
 Runtime code generation, such as using `IL emit`, should be avoided. It adds complexity and can introduce hard-to-debug issues. Always try to pre-compile as much of your code as possible and avoid mechanisms that depend on dynamic code generation.
 
-## Tips
+## Tips for Performance
 
 ### Avoid LINQ
 
@@ -34,12 +34,6 @@ Here are some best practices to avoid excessive garbage generation:
 - Implement object pools. Instead of creating and destroying objects repeatedly (such as projectiles or particles), reuse them.
 - Prefer data structures with sufficient initial capacity to avoid internal reallocations.
 - Be cautious with `foreach`. In some scenarios, it can generate temporary allocations. Using `for` provides more control over this behavior.
-
-### Treat I/O as asynchronous
-
-Input/output operations, such as saving player data or setting preferences, should be treated as asynchronous. Processes like saving data or accessing file information can cause stuttering if executed synchronously during the game’s main loop.
-
-Therefore, it is recommended to move such operations to separate threads, ensuring the game loop continues smoothly without interruptions.
 
 ### Thread Usage
 

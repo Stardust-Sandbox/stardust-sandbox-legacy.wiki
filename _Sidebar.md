@@ -22,6 +22,8 @@
 
 - [🛠️ Contribution Guide](Contributing-to-the-Project)
   - [👨‍💻 Coding](Contributing-to-the-Project-with-Coding)
+    - [📐 Code Style](Contributing-Code-Style)
+    - [✅ Good Practices](Contributing-Good-Practices)
 
 ## 📖 General Information
 
