@@ -5,74 +5,78 @@ This page provides a comprehensive overview of the tools currently available in 
 ## Table of Contents
 
 - [Table of Contents](#table-of-contents)
-- [Environment](#environment)
-	- [Heat Tool](#heat-tool)
-	- [Freeze Tool](#freeze-tool)
-- [Inks](#inks)
-	- [Black Ink Tool](#black-ink-tool)
-	- [White Ink Tool](#white-ink-tool)
-	- [Red Ink Tool](#red-ink-tool)
-	- [Orange Ink Tool](#orange-ink-tool)
-	- [Yellow Ink Tool](#yellow-ink-tool)
-	- [Green Ink Tool](#green-ink-tool)
-	- [Blue Ink Tool](#blue-ink-tool)
-	- [Gray Ink Tool](#gray-ink-tool)
-	- [Violet Ink Tool](#violet-ink-tool)
-	- [Brown Ink Tool](#brown-ink-tool)
+- [Contents](#contents)
+	- [Environment](#environment)
+		- [Heat Tool](#heat-tool)
+		- [Freeze Tool](#freeze-tool)
+	- [Inks](#inks)
+		- [Black Ink Tool](#black-ink-tool)
+		- [White Ink Tool](#white-ink-tool)
+		- [Red Ink Tool](#red-ink-tool)
+		- [Orange Ink Tool](#orange-ink-tool)
+		- [Yellow Ink Tool](#yellow-ink-tool)
+		- [Green Ink Tool](#green-ink-tool)
+		- [Blue Ink Tool](#blue-ink-tool)
+		- [Gray Ink Tool](#gray-ink-tool)
+		- [Violet Ink Tool](#violet-ink-tool)
+		- [Brown Ink Tool](#brown-ink-tool)
 
-## Environment
+## Contents
+
+### Environment
 
 Temperature-altering tools that modify the properties of elements and dyes.
 
-### Heat Tool
+#### Heat Tool
 
 Increases temperature to enhance dye activation and element reactivity.
 
-### Freeze Tool
+#### Freeze Tool
 
 Decreases temperature to stabilize dyes and elements.
 
-## Inks
+---
+
+### Inks
 
 Color application tools for adding pigmentation.
 
-### Black Ink Tool
+#### Black Ink Tool
 
 Applies black pigmentation to surfaces.
 
-### White Ink Tool
+#### White Ink Tool
 
 Applies white pigmentation to surfaces.
 
-### Red Ink Tool
+#### Red Ink Tool
 
 Applies red pigmentation to surfaces.
 
-### Orange Ink Tool
+#### Orange Ink Tool
 
 Applies orange pigmentation to surfaces.
 
-### Yellow Ink Tool
+#### Yellow Ink Tool
 
 Applies yellow pigmentation to surfaces.
 
-### Green Ink Tool
+#### Green Ink Tool
 
 Applies green pigmentation to surfaces.
 
-### Blue Ink Tool
+#### Blue Ink Tool
 
 Applies blue pigmentation to surfaces.
 
-### Gray Ink Tool
+#### Gray Ink Tool
 
 Applies gray pigmentation to surfaces.
 
-### Violet Ink Tool
+#### Violet Ink Tool
 
 Applies violet pigmentation to surfaces.
 
-### Brown Ink Tool
+#### Brown Ink Tool
 
 Applies brown pigmentation to surfaces.
-
