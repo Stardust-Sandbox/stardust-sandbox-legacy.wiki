@@ -22,7 +22,7 @@ By actively engaging with the project and following this updated workflow, you c
 
 ## Versioning
 
-We adhere to [Semantic Versioning (SemVer)](https://semver.org/). Focus on submitting pull requests (PRs) that involve `patch` or `minor` changes. Major changes should be discussed in advance to plan for future releases. Any removal of public properties or methods should be marked as `Obsolete` in the latest release branch.
+We adhere to [Semantic Versioning (SemVer)](https://semver.org/). Focus on submitting pull requests (PRs) that involve `patch` or `minor` changes. Major changes should be discussed in advance to plan for future releases.
 
 ## Code Style
 
