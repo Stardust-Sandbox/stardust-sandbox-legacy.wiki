@@ -2,6 +2,7 @@
 
 ## 🎮 Game Content
 
+- [🏆 Achievements](Achievements)
 - [🧩 Items](Items)
   - [🧬 Actors](Actors)
   - [⌛ Elements](Elements)
