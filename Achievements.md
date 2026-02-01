@@ -7,7 +7,7 @@ Achievements are a great way to track your progress and explore different aspect
 
 ## Content
 
-| NOME                           | DESCRIÇÃO                                                                |
+| Name                           | Description                                                              |
 | ------------------------------ | ------------------------------------------------------------------------ |
 | And So It Begins!              | Insert your first element in any world.                                  |
 | Mad Scientist in Training      | Insert at least 10 different elements into a single world.               |
