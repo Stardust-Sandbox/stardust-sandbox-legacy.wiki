@@ -13,7 +13,7 @@ Thank you for dedicating your time to play and experience this game.
 
 ### Programmers
 
-- [@igorunderplayer](https://github.com/igorunderplayer): general code operations helper.
+- [Igorzizinio](https://github.com/igorzizinio): general code operations helper.
 
 ### Artists
 
@@ -21,7 +21,7 @@ Thank you for dedicating your time to play and experience this game.
 
 ## Testers
 
-- [@igorunderplayer](https://github.com/igorunderplayer)
+- Eduardo \"Ice227\" Wesley
 - Focsi
 - Gabriel \"Insanya\" Cordeiro
-- Eduardo \"Ice227\" Wesley
+- [Igorzizinio](https://github.com/igorzizinio)
