@@ -13,11 +13,11 @@ Thank you for dedicating your time to play and experience this game.
 
 ### Programmers
 
-- [Igorzizinio](https://github.com/igorzizinio): general code operations helper.
+- [Igorzizinio](https://github.com/igorzizinio)
 
 ### Artists
 
-- **Focsi**: designed the fire sprite.
+- Focsi
 
 ## Testers
 
