@@ -11,13 +11,13 @@ Thank you for dedicating your time to play and experience this game.
 
 ## Contributors
 
-### Programmers
-
-- [Igorzizinio](https://github.com/igorzizinio)
-
 ### Artists
 
 - Focsi
+ 
+### Programmers
+
+- [Igorzizinio](https://github.com/igorzizinio)
 
 ## Testers
 
